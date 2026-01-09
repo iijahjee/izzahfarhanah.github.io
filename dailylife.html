@@ -1,0 +1,207 @@
+<html>
+    <head>
+        <title>Daily Life ⋆. 𐙚 ˚</title>
+    </head>
+    
+    <style>
+        body
+        {
+            background-image:url('wallpaper.jpeg');
+        }
+
+        .text-box
+        {
+            background-color: #F8FAD4;
+            padding: 20px;
+            border-radius: 10px;
+            width: 1460px;
+            max-width: 1460px;
+        }
+
+        .footer 
+        {
+            display: flex;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 98%;
+            z-index: 1000;
+            font-family: Comic Sans MS;
+            justify-content: space-between; 
+            align-items: center;
+            background-color: #5B7087;
+            color: white;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .left span,
+        .right span 
+        {
+            margin-right: 15px;
+        }
+
+        .right span:last-child 
+        {
+            margin-right: 0;
+        }
+
+        .right 
+        {
+            display: flex;
+            gap: 15px;
+        }
+
+        .right span,
+        .left span 
+        {
+            margin-right: 8px;
+        }
+
+        .left span:last-child 
+        {
+            margin-right: 0;
+        }
+
+        .left 
+        {
+            display: flex;
+            align-items: center !important;
+            justify-content: flex-start;
+            gap: 10px;
+        }
+
+        .text-stroke 
+        {
+            color: rgb(138, 156, 217);                  
+            -webkit-text-stroke: 2px rgb(0, 0, 0); 
+            font-size: 40px;               
+            font-weight: bold;              
+        }
+
+        .text-link 
+        {
+            color: lab(89.1% 14.41 -5.7);       
+            text-decoration: none; 
+            cursor: pointer;      
+        }
+
+        .text-link:hover {
+            text-decoration: underline; 
+        }
+
+        #backToTop 
+        {
+            position: fixed;       
+            bottom: 40px;          
+            right: 40px;           
+            padding: 10px 15px;
+            font-size: 18px;
+            background-color: #F5C9DC;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            display: none;        
+            z-index: 1000;
+            transition: background 0.3s;
+        }
+
+        #backToTop:hover 
+        {
+            background-color: #555;
+        }
+    </style>
+
+    <body>
+
+        <footer class="footer">
+            <div class="left">
+                <a href="homepage.html"><img src="homebuttons.png" height="40"></a>
+                <font size="4" face="Arial Black" color="#121E36">Izzah's Space .☘︎ ݁˖</font>
+            </div>
+            <div class="right">
+                <a href="about_me.html" class="text-link">About</a>
+                <a href="hobby.html" class="text-link">Hobby</a>
+                <a href="person_i_admire.html" class="text-link">Admire</a>
+                <a href="ambition.html" class="text-link">Ambition</a>
+                <a href="littlethings.html" class="text-link">What's Makes Me Happy</a>
+            </div>
+        </footer>
+
+<br>
+<br>
+<br>
+<br>
+
+    <hr size="3" color="black">
+        <font size="3" face="Arial Black" color="#243047">
+            <h2 align="center" class="text-stroke">DAILY LIFE ROUTINE</h2>
+        </font>
+    <hr size="3" color="black">
+<br>
+
+    <div align="center">
+        <img src="class.jpeg" width="300" border="5">
+        <img src="classes.jpeg" width="298" border="5">
+        <img src="ptar.jpeg" width="301" border="5">
+    </div>
+    
+<br>
+
+    <div class="text-box">
+        
+        <h4 style="text-align: justify">
+        <font size="3" face="Comic Sans MS" color="#243047">
+            My daily life routine usually starts in the morning when I prepare myself for the day. I wake up early, get ready, and have my 
+            breakfast. After that, I make sure everything I need is prepared before starting my daily activities. Having a routine helps me 
+            stay organized and feel more productive.
+<br>
+<br>
+            During the day, I attend my classes. I try my best to focus and pay attention to what is being taught. Classes help me gain new 
+            knowledge and improve my skills. Even though some days can be tiring, I know that learning is important for my future.
+<br>
+<br>
+            After finishing my classes, I like to spend some time playing games. Playing games helps me relax and release stress after a 
+            long day of studying. It also makes me feel happy and refreshed. Sometimes I play alone, and sometimes I play with friends.
+<br>
+<br>
+            In the evening, I enjoy cooking. Cooking is something I find fun and calming. I like trying simple recipes and helping prepare 
+            meals. Cooking also teaches me to be independent and appreciate food more.
+<br>
+<br>
+            I also make sure to have my own “me time” every day. During this time, I relax, rest, or do things I enjoy quietly. Me time 
+            helps me recharge my energy and take care of my mental health. It is a moment where I can be myself without any pressure.
+        </font>
+        </h4>
+    </div>
+
+<br>
+
+    <div align="center">
+        <img src="me time.jpeg" width="300" border="5">
+        <img src="roblox.jpeg" width="298" border="5">
+        <img src="cooking.jpg" width="301" border="5">
+    </div>
+
+        <button id="backToTop">↑ Top</button>
+
+    <script>
+            const btn = document.getElementById("backToTop");
+
+            window.onscroll = function() {
+            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            btn.style.display = "block";
+            } else {
+            btn.style.display = "none";
+            }
+            };
+
+            btn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+            );
+    </script>
+    </body>
+
+</html>
